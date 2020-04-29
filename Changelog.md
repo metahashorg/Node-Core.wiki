@@ -1,6 +1,6 @@
 **0.3.57**
 * View version in new format in dry run
-* Fix founder reward initialization on full chain check
+* Fix founder reward initialization in full chain check
 
 **0.3.54**
 * Added ability to fetch full chain from other cores
