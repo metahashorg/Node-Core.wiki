@@ -16,4 +16,4 @@ Configuration File example:
   ]
 }
 ```
-Be attention hostname, port, key, path, hash must be replaced with user values.
+Be attention hostname, port, key, path must be replaced with user values.
