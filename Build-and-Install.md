@@ -11,4 +11,4 @@ cd build
 cmake ..
 make
 ```
-After running these commands, Node-Core will be launched.
+After running these commands, Node-Core could be launched.
