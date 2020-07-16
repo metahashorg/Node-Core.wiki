@@ -1,20 +1,19 @@
-Configuration file parameters:
-```
-Line 1: network name [net-main|net-dev|net-test]
-Line 2: listening host port(127.0.0.1 9999)
-Line 3: metachain path
-Line 4: trusted bloсk hash (0x0000000000000000000000000000000000000000000000000000000000000000 for full blockchain)
-Line 5: private key
-Line 6...N: core list
-```
-
 Configuration File example:
 ```
-net-main
-111.222.111.222 9999
-/data/chain
-0000000000000000000000000000000000000000000000000000000000000000
-0x30740123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef
-31.172.81.114 9999
+{
+  "network": "net-main",
+  "hostname": "192.168.1.1",
+  "port": 9999,
+  "key": "0x307402abcdef....",
+  "path": "/data/metahash",
+  "hash": "85e6c78616632e4fba97efb1dfb403834fe909bc34e3c7efa836ff2ea974ba9b",
+  "cores": [
+    {
+      "network": "0x00fca67778165988703a302c1dfc34fd6036e209a20666969e",
+      "host": "31.172.81.114",
+      "port": 9999
+    }
+  ]
+}
 ```
-Be attention Lines 2-5 must be replaced with user values.
+Be attention hostname, port, key, path, hash must be replaced with user values.
