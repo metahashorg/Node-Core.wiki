@@ -1,7 +1,7 @@
 Configuration File example:
 ```
 {
-  "address": "net-main",
+  "network": "net-main",
   "hostname": "192.168.1.1",
   "port": 9999,
   "key": "0x307402abcdef....",
