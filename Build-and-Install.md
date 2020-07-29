@@ -13,4 +13,4 @@ make
 ```
 After running these commands, Node-Core could be launched.
 
-Please pay attention that these commands are for devices running UBUNTU 18.
+Please pay attention that these commands are for devices running UBUNTU 20.
