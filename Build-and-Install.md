@@ -1,4 +1,4 @@
-Please pay attention that these commands are for devices running **UBUNTU 20**.
+Please pay attention that Node-Core should be run under **UBUNTU 20.04**.
 
 The first step to install Node-Core is istalling the libraries:
 ```
