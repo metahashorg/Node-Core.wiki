@@ -15,4 +15,4 @@ cd build
 cmake ..
 make
 ```
-After running these commands, Node-Core could be launched.
+After running these commands, Node-Core could be launched. Please, before starting, replace the hash field in the config file with actual value. You can specify today's trusted Block hash or any other today's hash from http://venus.mhscan.com/
