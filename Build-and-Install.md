@@ -1,6 +1,6 @@
 Please pay attention that Node-Core should be run under **UBUNTU 20.04**.
 
-The first step to install Node-Core is istalling the libraries:
+The first step to install Node-Core is installing the libraries:
 ```
 sudo apt update
 
