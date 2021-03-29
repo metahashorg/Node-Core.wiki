@@ -17,3 +17,4 @@ Configuration File example:
 }
 ```
 Be attention hostname, port, key, path must be replaced with user values.
+Please, before starting, replace the hash field in the config file with actual value. You can specify today's trusted Block hash or any other today's hash from http://venus.mhscan.com/
